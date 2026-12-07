@@ -1,3 +1,5 @@
+> **© 2026 Hitha Kishore. All rights reserved.** Shared for portfolio viewing only. No copying, reuse or derivative work without written permission. See [LICENSE](LICENSE).
+
 > **▶ Live demo:** https://hithakishore-all.github.io/conviction-ai/ (runs in your browser, synthetic data)  
 > **🎬 Full walkthrough video:** https://www.loom.com/share/427af746c17e42399474bbfe055c6cf6
 
@@ -412,4 +414,4 @@ More in [docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md).
 
 ## License
 
-Apache 2.0. See [LICENSE](LICENSE). Fictional demo data included; ClearOps information is from the public sources linked in [packs/clearops.json](packs/clearops.json).
+© 2026 Hitha Kishore. All rights reserved. This repository is shared for portfolio viewing only; no permission is granted to copy, modify, distribute or use it without written consent. See [LICENSE](LICENSE). Versions published before December 7, 2026 were released under Apache 2.0. Fictional demo data included; ClearOps information is from the public sources linked in [packs/clearops.json](packs/clearops.json).
